@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bootstrap Calculator</title>
+    <meta name="description" content="Beautiful Calculator App with Bootstrap" />
+    <meta name="author" content="Lovable" />
+
+    <meta property="og:title" content="Bootstrap Calculator" />
+    <meta property="og:description" content="Beautiful Calculator App with Bootstrap" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@lovable_dev" />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="container-fluid min-vh-100 d-flex align-items-center justify-content-center bg-gradient">
+        <div class="card shadow-lg calculator-card">
+            <div class="card-header bg-dark text-white text-center py-3 card-header-custom">
+                <h4 class="mb-0">
+                    <i class="bi bi-calculator me-2"></i>
+                    Calculator
+                </h4>
+            </div>
+                
+            <div class="card-body p-4">
+                    <!-- Display -->
+                    <div class="mb-4">
+                        <input type="text" id="display" class="form-control form-control-lg text-end bg-light display-input" readonly/>
+                        <button id="deleteLastNum" class="btn btn-outline-dark" style="position: absolute; top: 6.2rem; left: 2rem;" onclick="deleteLastChar()">⌫</button>
+                    </div>
+
+                    <!-- Button Grid -->
+                <div class="row g-2">
+                    <!-- First Row -->
+                    <div class="col-6">
+                        <button class="btn btn-danger btn-lg w-100 calculator-btn" onclick="clearDisplay()">
+                            Clear
+                        </button>
+                    </div>
+                    <div class="col-3">
+                        <button class="btn btn-warning btn-lg w-100 calculator-btn" onclick="appendToDisplay('/')">
+                            ÷
+                        </button>
+                    </div>
+                    <div class="col-3">
+                        <button class="btn btn-warning btn-lg w-100 calculator-btn" onclick="appendToDisplay('*')">
+                            ×
+                        </button>
+                    </div>
+
+                    <!-- Second Row -->
+                    <div class="col-3">
+                        <button class="btn btn-outline-dark btn-lg w-100 calculator-btn" onclick="appendToDisplay('7')">
+                            7
+                        </button>
+                    </div>
+                    <div class="col-3">
+                        <button class="btn btn-outline-dark btn-lg w-100 calculator-btn" onclick="appendToDisplay('8')">
+                            8
+                        </button>
+                    </div>
+                    <div class="col-3">
+                        <button class="btn btn-outline-dark btn-lg w-100 calculator-btn" onclick="appendToDisplay('9')">
+                            9
+                        </button>
+                    </div>
+                    <div class="col-3">
+                        <button class="btn btn-warning btn-lg w-100 calculator-btn" onclick="appendToDisplay('-')">
+                            -
+                        </button>
+                    </div>
+
+                    <!-- Third Row -->
+                    <div class="col-3">
+                        <button class="btn btn-outline-dark btn-lg w-100 calculator-btn" onclick="appendToDisplay('4')">
+                            4
+                        </button>
+                    </div>
+                    <div class="col-3">
+                        <button class="btn btn-outline-dark btn-lg w-100 calculator-btn" onclick="appendToDisplay('5')">
+                            5
+                        </button>
+                    </div>
+                    <div class="col-3">
+                        <button class="btn btn-outline-dark btn-lg w-100 calculator-btn" onclick="appendToDisplay('6')">
+                            6
+                        </button>
+                    </div>
+                    <div class="col-3">
+                        <button class="btn btn-warning btn-lg w-100 calculator-btn" onclick="appendToDisplay('+')">
+                            +
+                        </button>
+                    </div>
+
+                    <!-- Fourth Row -->
+                    <div class="col-3">
+                        <button class="btn btn-outline-dark btn-lg w-100 calculator-btn" onclick="appendToDisplay('1')">
+                            1
+                        </button>
+                    </div>
+                    <div class="col-3">
+                        <button class="btn btn-outline-dark btn-lg w-100 calculator-btn" onclick="appendToDisplay('2')">
+                            2
+                        </button>
+                    </div>
+                    <div class="col-3">
+                        <button class="btn btn-outline-dark btn-lg w-100 calculator-btn" onclick="appendToDisplay('3')">
+                            3
+                        </button>
+                    </div>
+                    <div class="col-3" style="grid-row: span 2;">
+                        <button class="btn btn-success btn-lg w-100 calculator-btn equals-btn" onclick="calculate()">
+                            =
+                        </button>
+                    </div>
+
+                    <!-- Fifth Row -->
+                    <div class="col-6">
+                        <button class="btn btn-outline-dark btn-lg w-100 calculator-btn zero-btn" onclick="appendToDisplay('0')">
+                            0
+                        </button>
+                    </div>
+                    <div class="col-3">
+                        <button class="btn btn-outline-dark btn-lg w-100 calculator-btn dot-btn" onclick="appendToDisplay('.')">
+                            .
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-footer text-center text-muted py-2 card-footer-custom">
+                <small>Built with Bootstrap</small>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+    </body>
+</html>

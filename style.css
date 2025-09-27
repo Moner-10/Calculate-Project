@@ -1,0 +1,38 @@
+.bg-gradient {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.calculator-btn {
+  height: 60px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.equals-btn {
+  height: 128px;
+}
+
+.zero-btn, .dot-btn {
+  margin-top: -6.5rem;
+}
+
+.display-input {
+  font-size: 2rem;
+  font-weight: bold;
+  height: 70px;
+  border: 2px solid #e9ecef;
+  border-radius: 10px;
+}
+
+.calculator-card {
+  width: 350px;
+  border-radius: 20px;
+}
+
+.card-header-custom {
+  border-radius: 20px 20px 0 0;
+}
+
+.card-footer-custom {
+  border-radius: 0 0 20px 20px;
+}
